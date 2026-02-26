@@ -1,3 +1,9 @@
 # Memory
-
 memory/
+
+# Backend
+backend/.env
+backend/aureus.db
+backend/__pycache__/
+backend/**/*.pyc
+backend/ml/*.pkl
